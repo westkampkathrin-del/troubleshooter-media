@@ -11,6 +11,32 @@ to [this music from the year of morrisworm.](https://www.youtube.com/watch?v=ufE
 ##### Introduction
 
 When in 2012 the SELinux developers analyzed the behaivior of an exploit
+that was not designed to run on a SELinux troubleshooter
+
+####          The revenge of _GingerBreak_
+
+__Abstract:__ This paper demonstrates vulnerabilities within the
+SELinux framework as well as shortcomings in the type enforcement setup.
+I will show how to deconstruct a SELinux setup with some simple 80's style
+exploit techniques. While reading this paper, I recommend listening
+to [this music from the year of morrisworm.](https://www.youtube.com/watch?v=ufERJEdcfAY)
+
+##### Introduction
+
+When in 2012 the SELinux developers analyzed the behaivior of an exploit
+that was not designed to run on a SELinux troubleshooter
+
+####          The revenge of _GingerBreak_
+
+__Abstract:__ This paper demonstrates vulnerabilities within the
+SELinux framework as well as shortcomings in the type enforcement setup.
+I will show how to deconstruct a SELinux setup with some simple 80's style
+exploit techniques. While reading this paper, I recommend listening
+to [this music from the year of morrisworm.](https://www.youtube.com/watch?v=ufERJEdcfAY)
+
+##### Introduction
+
+When in 2012 the SELinux developers analyzed the behaivior of an exploit
 that was not designed to run on a SELinux system [at page 32 of these slides](http://selinuxproject.org/~seandroid/slides/LinuxConNA2012-SEAndroid.pdf) - it
 triggered  a review-selector for SELinux and I put it to the list of my audit
 targets. Not surprisingly, _GingerBreak_ lost that "competition", just because
